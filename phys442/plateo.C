@@ -1,6 +1,6 @@
 {  
     TCanvas *c1 = new TCanvas("c1", "Operating Voltage", 1200, 800);
-    c1->SetGrid(); 
+    c1->SetGrid(); /
 
   
     TGraphErrors *mygraph = new TGraphErrors("plateoregion.txt");
